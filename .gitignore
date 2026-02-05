@@ -1,0 +1,4 @@
+*.txt
+/tmp/
+parsed-logs/
+failures-db.json
